@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+
+# Local skill installs
+.agents/
+.claude/
+skills-lock.json

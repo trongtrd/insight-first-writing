@@ -1,0 +1,4 @@
+interface:
+  display_name: "Viết đoạn phân tích báo cáo"
+  short_description: "Viết và biên tập đoạn phân tích dựa trên bằng chứng"
+  default_prompt: "Dùng $insight-first-writing để biên tập đoạn này trong ngữ cảnh của mục, giữ đúng số liệu và nguồn."
