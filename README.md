@@ -2,33 +2,78 @@
 
 **English** · [Tiếng Việt](README.vi.md)
 
-An agent skill that turns a draft and its data into a clear analytical paragraph in Vietnamese. It opens with the finding, keeps every number tied to its source, and cuts caveats the reader does not need.
+**Turn a draft and its data into an analytical paragraph that opens with the finding.**
 
-It is written for policy, economic and sector reports, and works in Claude Code, ChatGPT Codex and Google Antigravity. The skill's instructions and output are in Vietnamese.
+[![Version](https://img.shields.io/badge/version-1.12.0-blue)](CHANGELOG.md) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+Insight-First Writing is an agent skill for writing and editing analytical paragraphs in Vietnamese, for policy, economic and sector reports. It keeps every number tied to its source, keeps the author's recommendations, and cuts caveats the reader does not need. It works in Claude Code, ChatGPT Codex and Google Antigravity. The skill's instructions and output are in Vietnamese.
+
+[Example](#example) · [Get started](#get-started) · [Three ways to use it](#three-ways-to-use-it) · [What a good paragraph does](#what-a-good-paragraph-does) · [When to use it](#when-to-use-it) · [Test results](#test-results)
 
 ## Example
 
-The section asks when new bus trips happen. The table gives trips on the 12 routes that ran in both years: peak hours rose from 1.2 to 1.3 million, off-peak hours from 0.8 to 1.2 million. All figures are made up.
+The section asks: *Which time slots on the badminton courts are still largely empty?* The table gives the share of slots booked in September 2025: morning 35%, midday 20%, afternoon 60%, evening 95%. All figures are made up.
 
 **Draft**
 
-> Trong những năm qua, giao thông công cộng luôn được thành phố quan tâm. Số liệu cho thấy lượt khách đi xe buýt có tăng, tuy nhiên cần thận trọng khi diễn giải vì số liệu chưa phản ánh mức hài lòng của hành khách. Cụ thể, 12 tuyến hoạt động trong cả hai năm có 2,5 triệu lượt khách năm 2025 so với 2,0 triệu lượt năm 2024. Giờ cao điểm tăng từ 1,2 lên 1,3 triệu lượt, giờ thấp điểm tăng từ 0,8 lên 1,2 triệu lượt. Số liệu cũng chưa cho biết hành khách có chuyển từ xe máy sang xe buýt hay không.
+> Nhu cầu chơi cầu lông của người dân ngày càng tăng. Tại 12 nhà thi đấu, buổi tối có 95% số suất được đặt, trong khi buổi trưa chỉ có 20% và buổi sáng là 35%. Trung tâm có thể giảm giá thuê sân buổi trưa cho sinh viên nếu cân đối được chi phí vận hành. Vào buổi chiều, 60% số suất được đặt. Số liệu mới chỉ phản ánh một tháng nên cần thận trọng khi sử dụng.
 
-**Result** (unedited output from Claude Code, version 1.9)
+**Result** (unedited output from Claude Code, version 1.12)
 
-> Lượt khách xe buýt tăng thêm chủ yếu rơi vào giờ thấp điểm. Trên 12 tuyến hoạt động cả hai năm (không gồm 4 tuyến mới mở năm 2025), lượt khách tăng 0,5 triệu, trong đó 0,4 triệu thuộc giờ thấp điểm. Lượt khách giờ thấp điểm tăng 50%, còn giờ cao điểm chỉ tăng khoảng 8%. Nhờ đó, giờ thấp điểm nay chiếm gần một nửa lượt khách của các tuyến này: 48% năm 2025, so với 40% năm 2024.
+> Trong tháng 9 năm 2025, ở 12 nhà thi đấu của trung tâm, sân cầu lông còn trống nhiều nhất vào buổi trưa và buổi sáng, khi chỉ 20% và 35% số suất có người đặt. Buổi chiều có 60% số suất được đặt, còn buổi tối gần kín với 95%. Trung tâm có thể giảm giá thuê sân buổi trưa cho sinh viên nếu cân đối được chi phí vận hành.
 
-The result answers the question in its first sentence: most of the added trips are off-peak. It keeps the limit that matters, because the network total includes four new routes. The remarks about passenger satisfaction and motorbike users go to the editor's notes, since the section is about time of day.
+| In the draft | What the skill does |
+| --- | --- |
+| Opens with a general claim that has no data behind it | Opens with the answer: midday and morning |
+| Places the recommendation (a midday discount for students) among the figures | Moves it to the end, still as something the centre "could" do if costs allow |
+| Ends by urging caution because the data cover one month | Puts "September 2025" in the first sentence and moves the remark to the editor's notes |
 
-## Install
+The editor's notes also tell the author that the booking system does not record age, so the recommendation about students needs more support.
 
-With the [`skills`](https://github.com/vercel-labs/skills) installer, for all three agents:
+<details>
+<summary><b>Example: a new paragraph from a table</b></summary>
+
+The section asks: *Which age group drops out of swimming classes most?* All figures are made up.
+
+| Age group | Enrolled | Completed |
+| --- | ---: | ---: |
+| 6–8 | 240 | 120 |
+| 9–11 | 300 | 255 |
+| 12–14 | 160 | 144 |
+
+**Result** (unedited output from Claude Code, version 1.12)
+
+> Trong lớp học bơi hè năm 2025 của Nhà thiếu nhi thành phố, nhóm 6–8 tuổi có tỷ lệ chưa hoàn thành cao nhất: 120 trong 240 trẻ đăng ký, tức một nửa, không dự đủ 12 buổi. Tỷ lệ này ở nhóm 9–11 tuổi là 15% và ở nhóm 12–14 tuổi là 10%. Do chênh lệch lớn như vậy, nhóm 6–8 tuổi chỉ chiếm hơn một phần ba số trẻ đăng ký nhưng chiếm 120 trong 181 trẻ chưa hoàn thành của toàn chương trình, tức khoảng hai phần ba. Tình trạng không học đủ buổi vì vậy tập trung ở nhóm nhỏ tuổi nhất, chứ không dàn đều giữa các nhóm tuổi.
+
+The paragraph names the 6–8 group first, then shows that it makes up about a third of enrolments but two thirds of the children who did not finish.
+
+</details>
+
+## Get started
+
+**1. Install** with the [`skills`](https://github.com/vercel-labs/skills) installer, which needs Node.js:
 
 ```bash
 npx skills add trongtrd/insight-first-writing --global --copy --agent claude-code codex antigravity
 ```
 
-Name only the agents you use. To install by hand, copy `skills/insight-first-writing` into the agent's skills folder:
+Name only the agents you use, then start a new session.
+
+**2. Send a request** with the section's question, the data and the source:
+
+```text
+Viết lại đoạn này cho báo cáo.
+Mục này trả lời câu hỏi: [the section's question or heading]
+Số liệu và nguồn: [paste the table and source note]
+Bản nháp: [paste the draft]
+```
+
+The agent picks up the skill from the request. You can also call it by name: `/insight-first-writing` in Claude Code and Antigravity, `$insight-first-writing` in Codex. Use the name in Codex if you have many skills installed, because Codex then drops their descriptions.
+
+<details>
+<summary><b>Install by hand</b></summary>
+
+Copy `skills/insight-first-writing` into the agent's skills folder:
 
 | Agent | Personal skills folder |
 | --- | --- |
@@ -36,41 +81,78 @@ Name only the agents you use. To install by hand, copy `skills/insight-first-wri
 | ChatGPT Codex | `~/.agents/skills/` |
 | Google Antigravity | `~/.gemini/config/skills/` |
 
-Start a new session after installing.
+</details>
 
-## Use
+## Three ways to use it
 
-Paste the draft with its data and source, and say what the section is about:
+| Ask for | You get | Example request |
+| --- | --- | --- |
+| **A rewrite** (default) | A replacement paragraph of about the same length, with editor's notes | "Viết lại đoạn này cho báo cáo." |
+| **A new paragraph from evidence** | A paragraph that answers the section's question within what the data supports | "Viết một đoạn 120 tiếng từ bảng này, trả lời câu hỏi…" |
+| **Comments only** | Prioritised comments with location and reason, and no replacement text | "Chỉ góp ý đoạn này, đừng viết lại." |
 
-```text
-Viết lại đoạn này cho báo cáo. Mục này trả lời câu hỏi: … Nguồn: … Bản nháp: …
-```
+## What a good paragraph does
 
-The agent picks up the skill from the request. You can also call it by name: `/insight-first-writing` in Claude Code and Antigravity, `$insight-first-writing` in Codex. Use the name in Codex if you have many skills installed, because Codex then drops their descriptions.
-
-| Ask for | You get |
+| Standard | What the skill does |
 | --- | --- |
-| A rewrite (default) | A replacement paragraph of about the same length, with editor's notes |
-| A new paragraph from evidence | A paragraph that answers the section's question within what the data supports |
-| Comments only | Prioritised comments with location and reason, and no replacement text |
+| **Finding first** | Opens with what the data shows and why it matters. |
+| **Numbers in scope** | Checks period, population, denominator and unit before any comparison. |
+| **Claims at the right strength** | Keeps observation, association, estimate and effect apart. |
+| **Text that adds to the figure** | Explains the chart, table or box next to it and avoids repeating it. |
+| **Limits that matter** | Keeps a limit in the paragraph when leaving it out would mislead the reader. Other limits move to the editor's notes. |
+| **The author's recommendations** | Keeps every recommendation in the draft, with who should act, under what conditions and how firmly. If the source does not support one, the editor's notes say so. |
 
-For spelling, translation, recalculating data or drafting a whole chapter, use another tool.
+## When to use it
 
-## What it checks
-
-- **Finding first.** The paragraph opens with what the data shows and why it matters.
-- **Numbers in scope.** Period, population, denominator and unit are checked before any comparison.
-- **Strength of claim.** Observation, association, estimate and effect are kept apart.
-- **Text beside a figure.** The paragraph explains the chart, table or box next to it and avoids repeating it.
-- **Limits that matter.** A limit stays in the paragraph when leaving it out would mislead the reader. Other limits move to the editor's notes.
-- **Recommendations.** Every recommendation in the draft stays, with who should act, under what conditions and how firmly. If the source does not support one, the editor's notes say so.
+| You need to | Use this skill? |
+| --- | --- |
+| Sharpen the point of an analytical paragraph | Yes |
+| Write the text beside a table, chart or box | Yes |
+| Find out where a paragraph is weak before editing it yourself | Yes, ask for comments only |
+| Draft a whole chapter or report | No, it works one paragraph at a time |
+| Fix spelling, translate or recalculate data | No, use another tool |
+| Write in another language | Not yet, it writes only in Vietnamese |
 
 ## Test results
 
-Version 1.12 was compared with version 1.9 in a blind test: five short paragraphs with made-up data, 40 rewrites per version, on all three agents. Three AI reviewers scored the rewrites using criteria fixed beforehand, and each score below is the majority view. Length was counted by a script.
+Version 1.12 has been through two blind tests on all three agents, using made-up data and scoring criteria fixed beforehand. Three AI reviewers scored every paragraph, and each score is the majority view. The table combines Codex and Antigravity.
+
+| Paragraphs with the problem | Baseline | Version 1.12 |
+| --- | ---: | ---: |
+| **New paragraphs, compared with no skill** | | |
+| Added an unneeded caveat | 33 of 36 | **3 of 36** |
+| Suggested action the section did not ask for | 11 of 36 | **1 of 36** |
+| **Rewrites, compared with version 1.9** | | |
+| Dropped or replaced the author's recommendation | 15 of 18 | **0 of 18** |
+| Added or kept an unneeded caveat | 21 of 30 | **2 of 30** |
+
+No paragraph in either test dropped a limit the reader needs.
+
+**Worth a second look:**
+
+- **The first sentence,** when Codex or Antigravity writes a new paragraph for a section that asks what to do first. In the two tasks of this kind, 11 of 12 paragraphs opened with figures and gave the answer later.
+- **The length and the last sentence,** when you use Codex. About half of its rewrites ran more than 20% over the draft, and all the remaining caveats in the table above are from Codex.
+
+<details>
+<summary><b>Full figures and method</b></summary>
+
+**New paragraphs from a table, compared with no skill.** Six tasks, 100–140 Vietnamese syllables each, 48 paragraphs per side. Both sides received the same tasks, and the copy of the skill already installed on the machine was blocked.
+
+| Paragraphs with the problem | Codex and Antigravity, no skill | 1.12 | Claude Code, no skill | 1.12 |
+| --- | ---: | ---: | ---: | ---: |
+| Added an unneeded caveat | 33 of 36 | 3 of 36 | 12 of 12 | 2 of 12 |
+| Suggested action the section did not ask for | 11 of 36 | 1 of 36 | 0 of 12 | 0 of 12 |
+| Dropped a limit the reader needs | 0 of 12 | 0 of 12 | 0 of 4 | 0 of 4 |
+| Claimed more than the source, or miscalculated | 5 of 36 | 1 of 36 | 0 of 12 | 0 of 12 |
+| Missed a main point | 1 of 36 | 1 of 36 | 0 of 12 | 0 of 12 |
+| First sentence did not answer the section's question | 10 of 36 | 16 of 36 | 4 of 12 | 2 of 12 |
+
+The data in one task contradicted itself. Without that task, unneeded caveats on Codex and Antigravity were 27 of 30 with no skill and 3 of 30 with version 1.12; all five no-skill paragraphs that claimed too much or miscalculated came from it. The reviewer run on Codex also saw large drops in the first two problems, but marked five Claude Code paragraphs written with version 1.12 as claiming more than the source; the other two reviewers did not agree.
+
+**Rewrites, compared with version 1.9.** Five short paragraphs, 40 rewrites per version. Length was counted by a script.
 
 | Rewrites with the problem | Codex and Antigravity, 1.9 | 1.12 | Claude Code, 1.9 | 1.12 |
-| --- | --- | --- | --- | --- |
+| --- | ---: | ---: | ---: | ---: |
 | Dropped or replaced the author's recommendation | 15 of 18 | 0 of 18 | 0 of 6 | 0 of 6 |
 | Added or kept an unneeded caveat | 21 of 30 | 2 of 30 | 2 of 10 | 0 of 10 |
 | Dropped a limit the reader needs | 0 of 12 | 0 of 12 | 0 of 4 | 0 of 4 |
@@ -79,7 +161,9 @@ Version 1.12 was compared with version 1.9 in a blind test: five short paragraph
 
 Two of the three reviewers scored dropped recommendations. The third, run on Codex, left that criterion blank and did not favour the change; all three found fewer unneeded caveats in 1.12.
 
-Codex accounts for both remaining caveats and ran long in about half of its rewrites, so check the last sentence and the length there. The models were GPT-6 Luna, Gemini 4 Neon and Claude Opus 5.5. Long lists of recommendations and new paragraphs written from evidence have not been tested with this version.
+**Models:** GPT-6 Luna, Gemini 4 Neon and Claude Opus 5.5, for both writing and scoring. Long lists of recommendations and paragraphs drawn from several sources have not been tested with this version.
+
+</details>
 
 ## Repository
 
@@ -90,6 +174,8 @@ skills/insight-first-writing/
 ├── references/mach-lap-luan.md   Argument patterns with worked paragraphs
 └── agents/openai.yaml            Display name for Codex
 ```
+
+Changes in each version are listed in the [CHANGELOG](CHANGELOG.md).
 
 ## Credits
 
