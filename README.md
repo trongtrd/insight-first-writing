@@ -14,7 +14,7 @@ The section asks when new bus trips happen. The table gives trips on the 12 rout
 
 > Trong những năm qua, giao thông công cộng luôn được thành phố quan tâm. Số liệu cho thấy lượt khách đi xe buýt có tăng, tuy nhiên cần thận trọng khi diễn giải vì số liệu chưa phản ánh mức hài lòng của hành khách. Cụ thể, 12 tuyến hoạt động trong cả hai năm có 2,5 triệu lượt khách năm 2025 so với 2,0 triệu lượt năm 2024. Giờ cao điểm tăng từ 1,2 lên 1,3 triệu lượt, giờ thấp điểm tăng từ 0,8 lên 1,2 triệu lượt. Số liệu cũng chưa cho biết hành khách có chuyển từ xe máy sang xe buýt hay không.
 
-**Result** (unedited output from Claude Code)
+**Result** (unedited output from Claude Code, version 1.9)
 
 > Lượt khách xe buýt tăng thêm chủ yếu rơi vào giờ thấp điểm. Trên 12 tuyến hoạt động cả hai năm (không gồm 4 tuyến mới mở năm 2025), lượt khách tăng 0,5 triệu, trong đó 0,4 triệu thuộc giờ thấp điểm. Lượt khách giờ thấp điểm tăng 50%, còn giờ cao điểm chỉ tăng khoảng 8%. Nhờ đó, giờ thấp điểm nay chiếm gần một nửa lượt khách của các tuyến này: 48% năm 2025, so với 40% năm 2024.
 
@@ -63,20 +63,23 @@ For spelling, translation, recalculating data or drafting a whole chapter, use a
 - **Strength of claim.** Observation, association, estimate and effect are kept apart.
 - **Text beside a figure.** The paragraph explains the chart, table or box next to it and avoids repeating it.
 - **Limits that matter.** A limit stays in the paragraph when leaving it out would mislead the reader. Other limits move to the editor's notes.
-- **Recommendations.** Who should act, under what conditions and how firmly all stay as drafted.
+- **Recommendations.** Every recommendation in the draft stays, with who should act, under what conditions and how firmly. If the source does not support one, the editor's notes say so.
 
 ## Test results
 
-Version 1.9 was compared with the previous version in a blind test: three report paragraphs, 12 rewrites per version, scored separately by two AI reviewers using criteria fixed beforehand. Both reviewers reported the same counts.
+Version 1.12 was compared with version 1.9 in a blind test: five short paragraphs with made-up data, 40 rewrites per version, on all three agents. Three AI reviewers scored the rewrites using criteria fixed beforehand, and each score below is the majority view. Length was counted by a script.
 
-| Rewrites out of 12 | Previous version | 1.9 |
-| --- | --- | --- |
-| Added an unneeded caveat | 11 | 3 |
-| Dropped a conclusion from the draft | 4 | 0 |
-| Dropped a limit the reader needs | 0 | 0 |
-| Claimed more than the evidence | 0 | 0 |
+| Rewrites with the problem | Codex and Antigravity, 1.9 | 1.12 | Claude Code, 1.9 | 1.12 |
+| --- | --- | --- | --- | --- |
+| Dropped or replaced the author's recommendation | 15 of 18 | 0 of 18 | 0 of 6 | 0 of 6 |
+| Added or kept an unneeded caveat | 21 of 30 | 2 of 30 | 2 of 10 | 0 of 10 |
+| Dropped a limit the reader needs | 0 of 12 | 0 of 12 | 0 of 4 | 0 of 4 |
+| Claimed more than the evidence | 0 of 30 | 0 of 30 | 0 of 10 | 0 of 10 |
+| Ran more than 20% over the draft's length | 7 of 30 | 8 of 30 | 1 of 10 | 1 of 10 |
 
-The rewrites were run on Claude Opus 5.5, and all three paragraphs came from one sector report. Codex and Antigravity have so far been tried only on the bus example above. Antigravity, at its default high thinking level, still added caveats of its own.
+Two of the three reviewers scored dropped recommendations. The third, run on Codex, left that criterion blank and did not favour the change; all three found fewer unneeded caveats in 1.12.
+
+Codex accounts for both remaining caveats and ran long in about half of its rewrites, so check the last sentence and the length there. The models were GPT-6 Luna, Gemini 4 Neon and Claude Opus 5.5. Long lists of recommendations and new paragraphs written from evidence have not been tested with this version.
 
 ## Repository
 

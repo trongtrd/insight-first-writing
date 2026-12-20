@@ -14,7 +14,7 @@ Mục báo cáo hỏi hành khách mới đi xe buýt vào giờ nào. Bảng đ
 
 > Trong những năm qua, giao thông công cộng luôn được thành phố quan tâm. Số liệu cho thấy lượt khách đi xe buýt có tăng, tuy nhiên cần thận trọng khi diễn giải vì số liệu chưa phản ánh mức hài lòng của hành khách. Cụ thể, 12 tuyến hoạt động trong cả hai năm có 2,5 triệu lượt khách năm 2025 so với 2,0 triệu lượt năm 2024. Giờ cao điểm tăng từ 1,2 lên 1,3 triệu lượt, giờ thấp điểm tăng từ 0,8 lên 1,2 triệu lượt. Số liệu cũng chưa cho biết hành khách có chuyển từ xe máy sang xe buýt hay không.
 
-**Kết quả** (nguyên văn từ Claude Code)
+**Kết quả** (nguyên văn từ Claude Code, bản 1.9)
 
 > Lượt khách xe buýt tăng thêm chủ yếu rơi vào giờ thấp điểm. Trên 12 tuyến hoạt động cả hai năm (không gồm 4 tuyến mới mở năm 2025), lượt khách tăng 0,5 triệu, trong đó 0,4 triệu thuộc giờ thấp điểm. Lượt khách giờ thấp điểm tăng 50%, còn giờ cao điểm chỉ tăng khoảng 8%. Nhờ đó, giờ thấp điểm nay chiếm gần một nửa lượt khách của các tuyến này: 48% năm 2025, so với 40% năm 2024.
 
@@ -63,20 +63,23 @@ Với việc sửa chính tả, dịch, tính lại số liệu hay viết cả 
 - **Mức khẳng định.** Phân biệt quan sát, liên hệ, ước tính và tác động.
 - **Lời viết cạnh hình.** Đoạn giải thích hình, bảng hoặc hộp đặt bên cạnh, tránh kể lại.
 - **Giới hạn có ý nghĩa.** Giới hạn ở lại trong đoạn khi bỏ đi sẽ làm người đọc hiểu sai. Các giới hạn khác chuyển xuống ghi chú biên tập.
-- **Kiến nghị.** Giữ nguyên chủ thể, điều kiện và mức độ "cần", "nên", "có thể" của bản nháp.
+- **Kiến nghị.** Giữ mọi kiến nghị của bản nháp, cùng chủ thể, điều kiện và mức độ "cần", "nên", "có thể". Nếu nguồn chưa đủ căn cứ, ghi chú biên tập sẽ nêu rõ.
 
 ## Kết quả thử nghiệm
 
-Bản 1.9 được so với bản trước trong một phép thử mù: ba đoạn báo cáo, mỗi bản viết lại 12 lượt, hai AI chấm riêng theo tiêu chí chốt từ trước. Hai phiếu chấm cho cùng kết quả.
+Bản 1.12 được so với bản 1.9 trong một phép thử mù: năm đoạn ngắn dùng số liệu giả lập, mỗi bản viết lại 40 lượt, trên cả ba agent. Ba AI chấm theo tiêu chí chốt từ trước, và mỗi điểm dưới đây lấy theo đa số. Độ dài do tập lệnh đếm.
 
-| Số lượt trên 12 | Bản trước | 1.9 |
-| --- | --- | --- |
-| Thêm lời rào đón thừa | 11 | 3 |
-| Bỏ mất một kết luận của bản nháp | 4 | 0 |
-| Bỏ mất giới hạn người đọc cần biết | 0 | 0 |
-| Khẳng định quá bằng chứng | 0 | 0 |
+| Số lượt mắc lỗi | Codex và Antigravity, 1.9 | 1.12 | Claude Code, 1.9 | 1.12 |
+| --- | --- | --- | --- | --- |
+| Bỏ hoặc thay kiến nghị của tác giả | 15/18 | 0/18 | 0/6 | 0/6 |
+| Thêm hoặc giữ lời rào đón thừa | 21/30 | 2/30 | 2/10 | 0/10 |
+| Bỏ mất giới hạn người đọc cần biết | 0/12 | 0/12 | 0/4 | 0/4 |
+| Khẳng định quá bằng chứng | 0/30 | 0/30 | 0/10 | 0/10 |
+| Dài hơn bản nháp quá 20% | 7/30 | 8/30 | 1/10 | 1/10 |
 
-Các lượt viết chạy trên Claude Opus 5.5, và cả ba đoạn lấy từ một báo cáo ngành. Codex và Antigravity mới được thử với ví dụ xe buýt ở trên. Antigravity, ở mức suy nghĩ cao mặc định, vẫn tự thêm lời rào đón.
+Hai trong ba AI có chấm lỗi bỏ kiến nghị. AI thứ ba, chạy trên Codex, bỏ trống tiêu chí này và không nghiêng về bản mới; cả ba đều thấy 1.12 bớt lời rào đón thừa.
+
+Hai lượt còn lời rào đón đều của Codex, và Codex viết dài quá mức ở khoảng một nửa số lượt. Khi dùng Codex, nên xem lại câu cuối và độ dài. Các mô hình được thử là GPT-6 Luna, Gemini 4 Neon và Claude Opus 5.5. Đoạn kiến nghị dài và ca viết mới từ bằng chứng chưa được thử với bản này.
 
 ## Cấu trúc
 
