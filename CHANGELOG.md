@@ -2,7 +2,7 @@
 
 This project follows [Semantic Versioning](https://semver.org/).
 
-## [1.12.0] - Unreleased
+## [1.12.0] - 2026-12-20
 
 - Every recommendation in the draft stays in the paragraph, including a single sentence inside an analytical paragraph. If the source does not support it, the editor's notes say so.
 - What a source note leaves unrecorded goes to the editor's notes, unless the paragraph would be misread without it.
