@@ -4,7 +4,7 @@
 
 **Biến bản nháp và số liệu thành đoạn phân tích mở đầu bằng phát hiện.**
 
-[![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.12.0-blue)](CHANGELOG.md) [![Giấy phép MIT](https://img.shields.io/badge/gi%E1%BA%A5y_ph%C3%A9p-MIT-green)](LICENSE)
+[![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.14.0-blue)](CHANGELOG.md) [![Giấy phép MIT](https://img.shields.io/badge/gi%E1%BA%A5y_ph%C3%A9p-MIT-green)](LICENSE)
 
 Insight-First Writing là skill cho AI agent, dùng để viết và biên tập đoạn phân tích tiếng Việt trong báo cáo chính sách, kinh tế và báo cáo ngành. Đoạn viết giữ số liệu gắn với nguồn, giữ kiến nghị của tác giả và lược những lời rào đón mà người đọc không cần. Skill dùng được trên Claude Code, ChatGPT Codex và Google Antigravity.
 
@@ -93,7 +93,7 @@ Chép thư mục `skills/insight-first-writing` vào nơi chứa skill của age
 
 | Tiêu chuẩn | Skill làm gì |
 | --- | --- |
-| **Phát hiện đứng đầu** | Mở bằng điều số liệu cho thấy và ý nghĩa của nó. |
+| **Câu trả lời đứng đầu** | Mở bằng phát hiện, hoặc bằng việc nên làm khi mục hỏi nên làm gì. Nếu số liệu chưa đủ để chọn, nói rõ và nêu số còn thiếu. |
 | **Số liệu đúng phạm vi** | Kiểm tra kỳ, đối tượng, mẫu số và đơn vị trước khi so sánh. |
 | **Khẳng định đúng mức** | Phân biệt quan sát, liên hệ, ước tính và tác động. |
 | **Lời và hình bổ sung nhau** | Giải thích hình, bảng hoặc hộp đặt bên cạnh, tránh kể lại. |
@@ -113,6 +113,8 @@ Chép thư mục `skills/insight-first-writing` vào nơi chứa skill của age
 
 ## Kết quả thử nghiệm
 
+Các số chấm mù dưới đây là của bản 1.12. Bản 1.14 đổi cách mở và kết đoạn, đã được thử trực tiếp trên những đề Codex từng viết hỏng, không chấm mù.
+
 Bản 1.12 đã qua hai phép thử mù trên cả ba agent, với số liệu giả lập và tiêu chí chấm chốt từ trước. Ba AI chấm từng đoạn, mỗi điểm lấy theo đa số. Bảng dưới gộp kết quả của Codex và Antigravity.
 
 | Số lượt mắc lỗi | Đối chứng | Bản 1.12 |
@@ -128,8 +130,8 @@ Trong cả hai phép thử, không lượt nào bỏ mất giới hạn mà ngư
 
 **Nên xem lại khi dùng:**
 
-- **Câu đầu,** khi viết mới bằng Codex hoặc Antigravity cho mục hỏi "nên làm gì trước". Ở hai đề loại này, 11/12 đoạn mở bằng số liệu, câu trả lời đến sau.
-- **Độ dài và câu cuối,** khi dùng Codex. Khoảng một nửa số đoạn viết lại dài hơn bản nháp quá 20%, và các lời rào đón còn sót trong bảng trên đều của Codex.
+- **Các con số tự suy ra,** khi dùng Codex. Đôi khi Codex tính sai tỷ lệ, như viết 70 "hơn gấp đôi" 40.
+- **Độ dài và câu cuối,** khi dùng Codex. Với bản 1.12, khoảng một nửa số đoạn viết lại dài hơn bản nháp quá 20%, và các lời rào đón còn sót trong bảng trên đều của Codex.
 
 <details>
 <summary><b>Số liệu đầy đủ và cách thử</b></summary>
@@ -158,6 +160,8 @@ Bảng số liệu của một đề có chỗ tự mâu thuẫn. Bỏ đề nà
 | Dài hơn bản nháp quá 20% | 7/30 | 8/30 | 1/10 | 1/10 |
 
 Hai trong ba AI có chấm lỗi bỏ kiến nghị. AI thứ ba, chạy trên Codex, bỏ trống tiêu chí này và không nghiêng về bản mới; cả ba đều thấy 1.12 bớt lời rào đón thừa.
+
+**Thử trực tiếp bản 1.14.** Codex viết đoạn cho mười đề ngắn, một AI biết trước phiên bản đọc từng bài. Trong ba lượt thử cuối, cả 26 đoạn có đủ số liệu để nêu việc nên làm đều mở bằng việc đó, và 1/26 đoạn nhắc lại ở câu cuối. Trong 8 đoạn thiếu số quyết định, không đoạn nào chọn bừa. Antigravity chưa chạy với câu chữ cuối cùng.
 
 **Mô hình:** GPT-6 Luna, Gemini 4 Neon và Claude Opus 5.5, dùng cho cả viết và chấm. Đoạn kiến nghị dài và đoạn viết từ nhiều nguồn chưa được thử với bản này.
 

@@ -2,6 +2,16 @@
 
 This project follows [Semantic Versioning](https://semver.org/).
 
+## [1.14.0] - 2026-12-21
+
+- The first sentence answers the section's question. When the heading asks what to do, it names the action and the main reason; when the heading asks what is happening, it states the finding.
+- When the source leaves the deciding figure blank for some options, the paragraph says the data cannot settle the choice and names the missing figure. Otherwise it makes the choice.
+- The recommended action is stated once. The last sentence adds a comparison and no longer repeats the opening.
+- A final check covers advice the section did not ask for, repeated recommendations, recommendations missing from a rewrite, and calculated figures.
+- One worked example revised to match.
+
+Version 1.13 was an internal trial and was not released.
+
 ## [1.12.0] - 2026-12-20
 
 - Every recommendation in the draft stays in the paragraph, including a single sentence inside an analytical paragraph. If the source does not support it, the editor's notes say so.

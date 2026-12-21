@@ -27,9 +27,9 @@ Quan hệ giữa tổng số, tỷ lệ và số lượng giải thích được
 
 **Đoạn viết, 5 câu**
 
-> Giao hàng trễ giảm ở bảy trong tám cụm được theo dõi, riêng cụm ven sông ghi nhận chiều ngược lại. Tỷ lệ chung của 210 cơ sở thuộc bảy cụm đầu giảm từ 24% xuống 17%. Ở cụm ven sông, tỷ lệ tăng từ 20% lên 37% trong cùng hai đợt khảo sát. Sáu trong 11 cơ sở báo giao trễ ở cụm này cho biết họ khó tìm phương tiện thay thế khi tuyến thường dùng gián đoạn. Vì vậy, cụm ven sông cần được xem trước, bắt đầu từ khả năng tìm phương tiện thay thế khi tuyến gián đoạn.
+> Cụm ven sông cần được xem trước, vì giao hàng trễ ở đây tăng trong khi giảm ở cả bảy cụm còn lại. Qua hai đợt khảo sát, tỷ lệ cơ sở báo giao trễ ở cụm này tăng từ 20% lên 37%. Trong cùng thời gian, tỷ lệ chung của 210 cơ sở thuộc bảy cụm kia giảm từ 24% xuống 17%. Sáu trong 11 cơ sở báo giao trễ ở cụm ven sông cho biết họ khó tìm phương tiện thay thế khi tuyến thường dùng gián đoạn. Khả năng tìm phương tiện thay thế vì vậy là điểm nên xem đầu tiên ở cụm này.
 
-Câu kết trả lời câu hỏi của mục, nên được nêu nơi cần xem và việc nên bắt đầu. Đoạn không gọi gián đoạn tuyến là nguyên nhân chính, nên việc chưa theo dõi số lần gián đoạn chỉ cần ghi ở Ghi chú biên tập. Giữ ngoại lệ vì nó thay đổi nơi cần xem trước. Nguồn về trải nghiệm của sáu cơ sở giúp xác định câu hỏi cần kiểm tra.
+Câu hỏi của mục là nơi nào cần xem trước, nên câu mở nêu ngay cụm đó và lý do. Câu kết không nhắc lại lựa chọn này mà thêm điểm nên bắt đầu. Đoạn không gọi gián đoạn tuyến là nguyên nhân chính, nên việc chưa theo dõi số lần gián đoạn chỉ cần ghi ở Ghi chú biên tập. Giữ ngoại lệ vì nó thay đổi nơi cần xem trước. Nguồn về trải nghiệm của sáu cơ sở giúp xác định câu hỏi cần kiểm tra.
 
 ## Phần vẫn so được khi phương pháp thay đổi
 

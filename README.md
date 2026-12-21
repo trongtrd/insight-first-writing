@@ -4,7 +4,7 @@
 
 **Turn a draft and its data into an analytical paragraph that opens with the finding.**
 
-[![Version](https://img.shields.io/badge/version-1.12.0-blue)](CHANGELOG.md) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.14.0-blue)](CHANGELOG.md) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 Insight-First Writing is an agent skill for writing and editing analytical paragraphs in Vietnamese, for policy, economic and sector reports. It keeps every number tied to its source, keeps the author's recommendations, and cuts caveats the reader does not need. It works in Claude Code, ChatGPT Codex and Google Antigravity. The skill's instructions and output are in Vietnamese.
 
@@ -95,7 +95,7 @@ Copy `skills/insight-first-writing` into the agent's skills folder:
 
 | Standard | What the skill does |
 | --- | --- |
-| **Finding first** | Opens with what the data shows and why it matters. |
+| **Answer first** | Opens with the finding, or with the action when the section asks what to do. If the data cannot settle a choice, it says so and names the missing figure. |
 | **Numbers in scope** | Checks period, population, denominator and unit before any comparison. |
 | **Claims at the right strength** | Keeps observation, association, estimate and effect apart. |
 | **Text that adds to the figure** | Explains the chart, table or box next to it and avoids repeating it. |
@@ -115,6 +115,8 @@ Copy `skills/insight-first-writing` into the agent's skills folder:
 
 ## Test results
 
+The blind-test figures below are for version 1.12. Version 1.14 changes how paragraphs open and close, and has been checked directly on the tasks where Codex went wrong, without blind scoring.
+
 Version 1.12 has been through two blind tests on all three agents, using made-up data and scoring criteria fixed beforehand. Three AI reviewers scored every paragraph, and each score is the majority view. The table combines Codex and Antigravity.
 
 | Paragraphs with the problem | Baseline | Version 1.12 |
@@ -130,8 +132,8 @@ No paragraph in either test dropped a limit the reader needs.
 
 **Worth a second look:**
 
-- **The first sentence,** when Codex or Antigravity writes a new paragraph for a section that asks what to do first. In the two tasks of this kind, 11 of 12 paragraphs opened with figures and gave the answer later.
-- **The length and the last sentence,** when you use Codex. About half of its rewrites ran more than 20% over the draft, and all the remaining caveats in the table above are from Codex.
+- **Calculated figures,** when you use Codex. It sometimes gets a ratio wrong, such as calling 70 "more than double" 40.
+- **The length and the last sentence,** when you use Codex. With version 1.12, about half of its rewrites ran more than 20% over the draft, and all the remaining caveats in the table above are from Codex.
 
 <details>
 <summary><b>Full figures and method</b></summary>
@@ -160,6 +162,8 @@ The data in one task contradicted itself. Without that task, unneeded caveats on
 | Ran more than 20% over the draft's length | 7 of 30 | 8 of 30 | 1 of 10 | 1 of 10 |
 
 Two of the three reviewers scored dropped recommendations. The third, run on Codex, left that criterion blank and did not favour the change; all three found fewer unneeded caveats in 1.12.
+
+**Direct check of version 1.14.** Codex wrote paragraphs for ten short tasks, and one AI reviewer who knew the version read them. In the last three rounds, all 26 paragraphs that had enough data to recommend an action opened with it, and 1 of 26 repeated it at the end. None of the 8 paragraphs with a missing deciding figure picked an option anyway. Antigravity has not been run on the final wording.
 
 **Models:** GPT-6 Luna, Gemini 4 Neon and Claude Opus 5.5, for both writing and scoring. Long lists of recommendations and paragraphs drawn from several sources have not been tested with this version.
 
