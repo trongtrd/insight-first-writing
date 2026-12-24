@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/insight-first-writing-vi.png" alt="Bản nháp về sân cầu lông được sắp lại: phát hiện trưa 20%, sáng 35% số suất có người đặt lên đầu, tiếp theo là bối cảnh và kiến nghị, còn lời nhắc thận trọng chuyển xuống ghi chú biên tập" width="100%">
+</p>
+
 # Insight-First Writing
 
 [English](README.md) · **Tiếng Việt**

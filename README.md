@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/insight-first-writing-en.png" alt="A draft about badminton court bookings reordered so that the finding, midday 20% and morning 35% of slots booked, comes first, followed by context and the recommendation, with the call for caution moved to the editor’s notes" width="100%">
+</p>
+
 # Insight-First Writing
 
 **English** · [Tiếng Việt](README.vi.md)
