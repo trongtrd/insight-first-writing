@@ -188,8 +188,6 @@ Skill làm từng đoạn một, bằng tiếng Việt. Để viết cả chươ
 
 **Từ các phép thử có đối chứng.** Quy tắc nào không giúp bài viết tốt hơn thì bị sửa hoặc bỏ. [Kết quả từng phép thử](docs/test-results.md).
 
-**Từ các dự án liên quan.** Cách xếp ý và nối câu lấy từ [Linear Writing](https://github.com/trongtrd/linear-writing). Quy tắc về lối viết phòng thủ tham khảo [anti-defensive-writing-Skill](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill) của Adkid-Zephyr và [anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing) của Kiterlin, đều theo giấy phép MIT. Phần phối hợp lời với hình tham khảo bài [Behind the Scenes of Paper Writing](https://www.sophielwang.com/blog/paper-writing) của Sophie Wang.
-
 Quy tắc đầy đủ ở [SKILL.md](skills/insight-first-writing/SKILL.md). Thay đổi qua từng phiên bản ở [CHANGELOG](CHANGELOG.md).
 
 ## Giấy phép

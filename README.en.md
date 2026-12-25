@@ -190,8 +190,6 @@ The skill works on one paragraph at a time, in Vietnamese. For whole chapters, t
 
 **From controlled tests.** A rule that does not improve the writing is revised or dropped. [See every test](docs/test-results.en.md).
 
-**From related work.** The approach to ordering ideas and linking sentences comes from [Linear Writing](https://github.com/trongtrd/linear-writing). The rule on defensive writing draws on [anti-defensive-writing-Skill](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill) by Adkid-Zephyr and [anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing) by Kiterlin, both under the MIT License. The guidance on pairing text with figures draws on Sophie Wang's [Behind the Scenes of Paper Writing](https://www.sophielwang.com/blog/paper-writing).
-
 The full rules are in [SKILL.md](skills/insight-first-writing/SKILL.md), in Vietnamese. Changes in each version are in the [CHANGELOG](CHANGELOG.md).
 
 ## License
