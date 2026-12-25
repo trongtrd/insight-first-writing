@@ -2,6 +2,28 @@
 
 This project follows [Semantic Versioning](https://semver.org/).
 
+## [1.16.0] - 2026-12-25
+
+How paragraphs open and close, based on a count of 90 published paragraphs from McKinsey, BCG and KPMG:
+
+- The first sentence answers the section's question in words, including the reason when the heading asks why. Figures follow in the next sentence.
+- When readers need it, one sentence says what the finding means before the figures arrive.
+- A paragraph about what is happening ends on its last new piece of evidence, meaning or mechanism. A paragraph about what to do ends on a step, condition or result named in the source, and does not work out targets of its own.
+- Comparisons with several items use the closest one or a range instead of repeating the table.
+
+How sentences connect, drawing on [Linear Writing](https://github.com/trongtrd/linear-writing):
+
+- What the reader needs first comes first, and each sentence picks up from the one before it.
+- "Because", "so" and "however" are used only when the source, a rule or the arithmetic supports the relation.
+- One name for each measure, step or group. "This" always comes with a noun and points to something in the previous sentence.
+- Facts that do not help answer the section's question move to the editor's notes.
+- A draft that already reads well comes back word for word.
+- A new section in `mach-lap-luan.md` covers disconnected drafts, with a table of relations and a worked example.
+
+The README has new examples, and the full test figures now have [their own page](docs/test-results.en.md). The repository now opens in Vietnamese; the English README is [README.en.md](README.en.md).
+
+Version 1.15 was an internal version and was not released.
+
 ## [1.14.0] - 2026-12-21
 
 - The first sentence answers the section's question. When the heading asks what to do, it names the action and the main reason; when the heading asks what is happening, it states the finding.

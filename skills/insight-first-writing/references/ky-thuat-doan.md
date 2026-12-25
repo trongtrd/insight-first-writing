@@ -14,7 +14,7 @@ Bắt đầu từ câu hỏi của mục và đọc cùng tiêu đề, đoạn k
 
 | Thông tin cần giữ | Vị trí và cách viết |
 | --- | --- |
-| Đối tượng, chỉ tiêu, kỳ, mẫu số hoặc kịch bản xác định ý nghĩa con số | Lồng gọn vào câu kết quả. Dùng “ghi nhận”, “khảo sát cho thấy” hoặc “mô hình ước tính” theo loại bằng chứng. |
+| Đối tượng, chỉ tiêu, kỳ, mẫu số hoặc kịch bản xác định ý nghĩa con số | Lồng gọn vào câu đưa con số. Dùng “ghi nhận”, “khảo sát cho thấy” hoặc “mô hình ước tính” theo loại bằng chứng. |
 | Điều mà nếu thiếu, chính con số, phép so hoặc quan hệ nhân quả trong đoạn bị đọc sai | Viết kết quả trước, nêu điều này trong một câu gọn, rồi đi tiếp với lập luận. |
 | Chi tiết phục vụ kiểm chứng, giả định phụ hoặc ngoại lệ ít liên quan đến câu hỏi của mục | Đặt ở chú thích hoặc phần phương pháp nếu người đọc vẫn hiểu đúng khi đọc riêng thân bài. Lược nhắc lại nếu thông tin đã có đủ ở nơi phù hợp. |
 

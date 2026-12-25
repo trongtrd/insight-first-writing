@@ -13,9 +13,9 @@ Chọn cách triển khai theo câu hỏi của mục. Mỗi câu có thể nêu
 
 **Bằng chứng giả lập.** Cùng tập thủ tục ở hai quý, số hồ sơ tăng từ 1.000 lên 1.400. Tỷ lệ đúng hạn lần lượt là 90% và 92%. Hai quý có 100 và 112 hồ sơ quá hạn. Quý sau có 68 hồ sơ quá hạn đang chờ ý kiến chuyên ngành. Chưa phân theo cơ quan trả lời.
 
-**Đoạn viết, 5 câu**
+**Đoạn viết, 4 câu**
 
-> Quý II có nhiều hồ sơ quá hạn hơn quý I dù tỷ lệ giải quyết đúng hạn đã tăng. Trong cùng tập thủ tục, số hồ sơ tăng từ 1.000 lên 1.400, còn tỷ lệ đúng hạn tăng từ 90% lên 92%. Như vậy, tỷ lệ trễ đã giảm, nhưng mức tăng số hồ sơ đủ lớn để số hồ sơ trễ vẫn tăng từ 100 lên 112. Trong 112 hồ sơ quá hạn của quý II, 68 hồ sơ đang chờ ý kiến chuyên ngành. Riêng khâu này chiếm khoảng ba phần năm số hồ sơ trễ, nhiều hơn tất cả các trường hợp còn lại cộng lại.
+> Quý II có nhiều hồ sơ quá hạn hơn quý I dù tỷ lệ giải quyết đúng hạn đã tăng. Trong cùng tập thủ tục, số hồ sơ tăng từ 1.000 lên 1.400, còn tỷ lệ đúng hạn tăng từ 90% lên 92%. Như vậy, tỷ lệ trễ đã giảm, nhưng mức tăng số hồ sơ đủ lớn để số hồ sơ trễ vẫn tăng từ 100 lên 112. Trong 112 hồ sơ quá hạn của quý II, 68 hồ sơ, khoảng ba phần năm, đang chờ ý kiến chuyên ngành.
 
 Quan hệ giữa tổng số, tỷ lệ và số lượng giải thích được bằng phép tính. Câu kết nêu nơi tập trung phần lớn số hồ sơ trễ. Việc nhật ký chưa phân theo cơ quan trả lời được ghi ở Ghi chú biên tập, vì đoạn không nói hồ sơ đang chờ ở cơ quan nào.
 
@@ -49,4 +49,36 @@ Câu hỏi của mục là nơi nào cần xem trước, nên câu mở nêu nga
 
 > Ở năm trong tám quận có nhật ký theo dõi, hồ sơ đăng ký lại chờ chuyển sang phòng chuyên môn lâu hơn thời gian thẩm định. Quận A thử giao một đầu mối đã được phân quyền nhận danh sách hồ sơ đủ điều kiện và chuyển đến phòng phụ trách. Nhật ký của quận ghi ba hồ sơ chuyển nhầm phòng trong tháng thử, so với chín hồ sơ tháng trước, chưa tính theo tổng số hồ sơ chuyển mỗi tháng. Cách làm này nhắm đúng khâu chờ lâu ở năm quận.
 
-Ca cụ thể làm rõ thay đổi tại khâu bàn giao. Mẫu số còn thiếu được lồng vào câu kết quả, vì nếu không nêu, người đọc dễ hiểu rằng tỷ lệ chuyển nhầm đã giảm. Bằng chứng của tám quận xác định mức độ phổ biến của vướng mắc trong nhóm theo dõi.
+Ca cụ thể làm rõ thay đổi tại khâu bàn giao. Mẫu số còn thiếu được lồng vào câu đưa con số, vì nếu không nêu, người đọc dễ hiểu rằng tỷ lệ chuyển nhầm đã giảm. Bằng chứng của tám quận xác định mức độ phổ biến của vướng mắc trong nhóm theo dõi.
+
+## Nối câu trong một bản nháp rời rạc
+
+Làm theo thứ tự: tách bản nháp thành từng ý, gọi tên quan hệ giữa các ý, xếp lại, rồi mới chọn từ nối.
+
+| Quan hệ giữa hai câu | Cần có gì mới được dùng | Cách nối |
+| --- | --- | --- |
+| Cái này dẫn tới cái kia | Nguồn nêu, quy định hoặc phép tính cho thấy | “vì”, “nên”, “do đó” |
+| Hai thay đổi trong cùng một bước hoặc một nhóm | Nguồn có cả hai số liệu nhưng chưa nêu cái nào gây ra cái nào | “khi”, “trong lúc”, rồi ghi điểm chưa nêu ở Ghi chú biên tập |
+| Ngược với điều vừa chờ đợi | Câu trước làm người đọc nghĩ theo hướng khác | “nhưng”, “tuy nhiên”, “dù” |
+| So hai đối tượng | Cùng chỉ tiêu, cùng kỳ | “còn”, “trong khi”, “so với” |
+| Từ tổng xuống phần | Phần nằm trong tổng vừa nêu | “trong đó”, “riêng”, “trong số này” |
+| Thêm bằng chứng cho cùng một ý | Cả hai cùng đỡ cho câu mở | Nhắc lại đối tượng ở đầu câu |
+| Chỉ xảy ra cùng kỳ | Nguồn không nêu quan hệ | Hai câu riêng, không từ nối. Bỏ câu không giúp trả lời câu hỏi của mục |
+
+Vế đầu câu phải cùng chủ thể với vế sau. “Nhận được phản ánh của hành khách, tuyến 5 đã trễ hơn” khiến tuyến xe thành người nhận phản ánh.
+
+**Câu hỏi của mục.** Vì sao xe buýt tuyến 5 hay trễ?
+
+**Bằng chứng giả lập.** Cầu Mới được sửa từ tháng 3 năm 2025 và chỉ còn một làn. Xe tuyến 5 trễ bình quân 4 phút trước khi sửa cầu và 12 phút sau đó. Sổ điều hành ghi xe tuyến 5 chờ ở đầu cầu bình quân 8 phút mỗi chuyến. Các tuyến không qua cầu trễ 3–4 phút. Công ty sơn lại xe vào tháng 4.
+
+**Bản nháp**
+
+> Công ty đã sơn lại xe từ tháng 4 năm 2025, tuy nhiên tuyến 5 vẫn trễ 12 phút. Cầu Mới chỉ còn một làn. Các tuyến khác trễ 3–4 phút. Điều này bắt đầu từ tháng 3, khi cầu được sửa. Trước đó, tình trạng chậm chuyến là 4 phút. Xe chờ ở đầu cầu 8 phút.
+
+**Đoạn viết lại, 4 câu**
+
+> Tuyến 5 hay trễ vì xe phải chờ qua cầu Mới, nơi chỉ còn một làn trong thời gian sửa. Từ khi cầu được sửa vào tháng 3 năm 2025, xe tuyến 5 trễ bình quân 12 phút, so với 4 phút trước đó. Phần trễ tăng thêm này đúng bằng thời gian xe chờ ở đầu cầu, bình quân 8 phút mỗi chuyến theo sổ điều hành. Các tuyến không qua cầu chỉ trễ 3–4 phút.
+
+Mỗi câu bắt từ câu trước: việc sửa cầu, rồi phần trễ tăng thêm, rồi các tuyến không qua cầu. “Tình trạng chậm chuyến” đổi về “trễ” để cả đoạn dùng một từ. “Điều này” được thay bằng tên sự việc. Việc sơn xe không liên quan tới chuyện trễ, nên được đưa xuống Ghi chú biên tập cùng từ “tuy nhiên” của nó.
+
+Cách tách ý, gọi tên quan hệ, xếp thứ tự rồi mới nối câu lấy từ [Linear Writing](https://github.com/trongtrd/linear-writing).
