@@ -138,6 +138,8 @@ Mỗi thay đổi đáng kể được giải thích trong **ghi chú biên tậ
 npx skills add trongtrd/insight-first-writing --global --copy --agent claude-code codex antigravity
 ```
 
+Trên claude.ai, mở **Customize > Plugins > Add > Add marketplace**, nhập `trongtrd/insight-first-writing`, chọn **Sync** rồi thêm plugin `insight-first-writing`.
+
 **2. Mở phiên làm việc mới và gửi yêu cầu** kèm câu hỏi của mục, số liệu và nguồn:
 
 ```text

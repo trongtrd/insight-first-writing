@@ -140,6 +140,8 @@ The **editor's notes** that come with each paragraph explain the main changes, s
 npx skills add trongtrd/insight-first-writing --global --copy --agent claude-code codex antigravity
 ```
 
+On claude.ai, open **Customize > Plugins > Add > Add marketplace**, enter `trongtrd/insight-first-writing`, select **Sync**, then add the `insight-first-writing` plugin.
+
 **2. Start a new session and send a request** with the section's question, the data and the source:
 
 ```text

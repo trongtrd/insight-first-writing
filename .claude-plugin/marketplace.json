@@ -1,0 +1,14 @@
+{
+  "name": "trongtrd-insight-first-writing",
+  "description": "Insight-First Writing skill by trongtrd",
+  "owner": {
+    "name": "trongtrd"
+  },
+  "plugins": [
+    {
+      "name": "insight-first-writing",
+      "source": "./",
+      "description": "Viết lại, viết mới hoặc góp ý đoạn phân tích tiếng Việt từ bản nháp và số liệu"
+    }
+  ]
+}
