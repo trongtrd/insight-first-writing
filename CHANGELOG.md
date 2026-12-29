@@ -2,6 +2,10 @@
 
 This project follows [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+- Added a Claude plugin marketplace manifest and installation steps, so the skill can be installed from this repository on claude.ai. The skill itself is unchanged.
+
 ## [1.16.0] - 2026-12-25
 
 How paragraphs open and close, based on a count of 90 published paragraphs from McKinsey, BCG and KPMG:
